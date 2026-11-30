@@ -36,18 +36,6 @@
     "carbs": 125
   },
   {
-    "id": "040442",
-    "category": "onigiri",
-    "url": "https://www.sej.co.jp/products/a/item/040442/kanto/",
-    "name": "黒舞茸ご飯おむすび",
-    "price": 160,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 221,
-    "protein": 3.2,
-    "fat": 2.3,
-    "carbs": 49
-  },
-  {
     "id": "040542",
     "category": "bento",
     "url": "https://www.sej.co.jp/products/a/item/040542/kanto/",
@@ -70,18 +58,6 @@
     "protein": 5.1,
     "fat": 0.8,
     "carbs": 37.2
-  },
-  {
-    "id": "040892",
-    "category": "onigiri",
-    "url": "https://www.sej.co.jp/products/a/item/040892/kanto/",
-    "name": "そばめしおむすびからしマヨソース入り",
-    "price": 160,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 241,
-    "protein": 4.2,
-    "fat": 8.6,
-    "carbs": 37.3
   },
   {
     "id": "040899",
@@ -168,24 +144,12 @@
     "carbs": 105
   },
   {
-    "id": "040991",
-    "category": "sushi",
-    "url": "https://www.sej.co.jp/products/a/item/040991/kanto/",
-    "name": "濃厚ソースのヒレカツ巻4巻",
-    "price": 430,
-    "area": "埼玉県、千葉県、東京都、神奈川県、静岡県、九州",
-    "calories": 433,
-    "protein": 9.6,
-    "fat": 16.3,
-    "carbs": 63.4
-  },
-  {
     "id": "040993",
     "category": "onigiri",
     "url": "https://www.sej.co.jp/products/a/item/040993/kanto/",
     "name": "手巻おにぎり ピリ辛高菜",
     "price": 203,
-    "area": "東北、埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、近畿、島根県、広島県、山口県",
+    "area": "東北、埼玉県、千葉県、東京都、神奈川県、新潟県、近畿、島根県、広島県、山口県",
     "calories": 172,
     "protein": 3.5,
     "fat": 1.5,
@@ -197,7 +161,7 @@
     "url": "https://www.sej.co.jp/products/a/item/040995/kanto/",
     "name": "五目いなり",
     "price": 214,
-    "area": "東北、関東、中国、四国、福岡県、佐賀県、長崎県、熊本県、大分県",
+    "area": "関東、中国、四国、福岡県、佐賀県、長崎県、熊本県、大分県",
     "calories": 193,
     "protein": 5.8,
     "fat": 3.8,
@@ -221,7 +185,7 @@
     "url": "https://www.sej.co.jp/products/a/item/041169/kanto/",
     "name": "ソーセージステーキ&豚焼肉弁当",
     "price": 678,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
+    "area": "栃木県、群馬県、埼玉県",
     "calories": 730,
     "protein": 21.5,
     "fat": 27,
@@ -233,7 +197,7 @@
     "url": "https://www.sej.co.jp/products/a/item/041222/kanto/",
     "name": "焼きさば御飯(もち麦)",
     "price": 430,
-    "area": "北海道、東北、関東、近畿",
+    "area": "関東、近畿",
     "calories": 317,
     "protein": 11,
     "fat": 6.5,
@@ -324,18 +288,6 @@
     "carbs": 29.1
   },
   {
-    "id": "041739",
-    "category": "sushi",
-    "url": "https://www.sej.co.jp/products/a/item/041739/kanto/",
-    "name": "サラダ巻4巻",
-    "price": 430,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 338,
-    "protein": 7.7,
-    "fat": 8.2,
-    "carbs": 59.7
-  },
-  {
     "id": "041814",
     "category": "bento",
     "url": "https://www.sej.co.jp/products/a/item/041814/kanto/",
@@ -372,6 +324,18 @@
     "carbs": 42.7
   },
   {
+    "id": "041899",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/041899/kanto/",
+    "name": "鳥めしおむすび",
+    "price": 149,
+    "area": "栃木県、群馬県、埼玉県",
+    "calories": 199,
+    "protein": 5.1,
+    "fat": 1.4,
+    "carbs": 42.3
+  },
+  {
     "id": "041907",
     "category": "onigiri",
     "url": "https://www.sej.co.jp/products/a/item/041907/kanto/",
@@ -396,6 +360,18 @@
     "carbs": 36.5
   },
   {
+    "id": "041985",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/041985/kanto/",
+    "name": "和風ツナマヨネーズおむすび",
+    "price": 160,
+    "area": "茨城県",
+    "calories": 251,
+    "protein": 4.8,
+    "fat": 7,
+    "carbs": 42.9
+  },
+  {
     "id": "042062",
     "category": "bento",
     "url": "https://www.sej.co.jp/products/a/item/042062/kanto/",
@@ -406,6 +382,54 @@
     "protein": 29.4,
     "fat": 7.6,
     "carbs": 102.4
+  },
+  {
+    "id": "042067",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/042067/kanto/",
+    "name": "おおきなおむすび和風ツナマヨネーズ",
+    "price": 214,
+    "area": "茨城県",
+    "calories": 386,
+    "protein": 7.4,
+    "fat": 11.5,
+    "carbs": 64.4
+  },
+  {
+    "id": "042069",
+    "category": "bento",
+    "url": "https://www.sej.co.jp/products/a/item/042069/kanto/",
+    "name": "和風ツナマヨネーズと明太子の御飯",
+    "price": 430,
+    "area": "茨城県、栃木県、群馬県、埼玉県",
+    "calories": 426,
+    "protein": 15.4,
+    "fat": 11.1,
+    "carbs": 66.5
+  },
+  {
+    "id": "042072",
+    "category": "bento",
+    "url": "https://www.sej.co.jp/products/a/item/042072/kanto/",
+    "name": "上州の味 鳥めし弁当 国産鶏むね肉使用",
+    "price": 646,
+    "area": "栃木県、群馬県、埼玉県",
+    "calories": 506,
+    "protein": 24.8,
+    "fat": 3.5,
+    "carbs": 94.2
+  },
+  {
+    "id": "042080",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/042080/kanto/",
+    "name": "おおきなおむすび 鶏ごぼう 紫峰使用",
+    "price": 192,
+    "area": "茨城県",
+    "calories": 263,
+    "protein": 7.5,
+    "fat": 2.3,
+    "carbs": 53.7
   },
   {
     "id": "042084",
@@ -420,16 +444,16 @@
     "carbs": 32.2
   },
   {
-    "id": "042088",
-    "category": "sushi",
-    "url": "https://www.sej.co.jp/products/a/item/042088/kanto/",
-    "name": "鶏唐揚げマヨネーズ巻4巻",
-    "price": 419,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 499,
-    "protein": 10.3,
-    "fat": 20.5,
-    "carbs": 69.8
+    "id": "042085",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/042085/kanto/",
+    "name": "味噌たっぷり 味噌おにぎり",
+    "price": 171,
+    "area": "群馬県、埼玉県",
+    "calories": 198,
+    "protein": 4.1,
+    "fat": 1.8,
+    "carbs": 42.3
   },
   {
     "id": "042092",
@@ -449,11 +473,47 @@
     "url": "https://www.sej.co.jp/products/a/item/042138/kanto/",
     "name": "チキン南蛮&スタミナ豚焼肉弁当",
     "price": 754,
-    "area": "北海道、東北、関東、甲信越、北陸、静岡県、近畿、九州",
+    "area": "北海道、東北、茨城県、栃木県、群馬県、埼玉県、山梨県、長野県、静岡県、沖縄",
     "calories": 848,
     "protein": 34.2,
     "fat": 24.3,
     "carbs": 126.1
+  },
+  {
+    "id": "042181",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/042181/kanto/",
+    "name": "おおきなおむすび たらこバター醤油",
+    "price": 289,
+    "area": "青森県、岩手県、宮城県、秋田県、福島県、埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、東海、近畿、中国、四国",
+    "calories": 295,
+    "protein": 7,
+    "fat": 2.6,
+    "carbs": 62.3
+  },
+  {
+    "id": "042191",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/042191/kanto/",
+    "name": "新潟県産コシヒカリおむすび 厚切り牛たん",
+    "price": 322,
+    "area": "関東、山梨県、北陸、東海",
+    "calories": 217,
+    "protein": 4.3,
+    "fat": 5.2,
+    "carbs": 39
+  },
+  {
+    "id": "042193",
+    "category": "onigiri",
+    "url": "https://www.sej.co.jp/products/a/item/042193/kanto/",
+    "name": "新潟県産コシヒカリおむすび 厚切り牛たん",
+    "price": 322,
+    "area": "千葉県",
+    "calories": 217,
+    "protein": 4.3,
+    "fat": 5.2,
+    "carbs": 39
   },
   {
     "id": "042484",
@@ -466,6 +526,18 @@
     "protein": 6.6,
     "fat": 15.4,
     "carbs": 36.3
+  },
+  {
+    "id": "042495",
+    "category": "bento",
+    "url": "https://www.sej.co.jp/products/a/item/042495/kanto/",
+    "name": "さつまいも御飯幕の内",
+    "price": 646,
+    "area": "北海道、東北、関東、山梨県、長野県、東海、近畿、鳥取県、島根県、岡山県、広島県、四国",
+    "calories": 507,
+    "protein": 19.7,
+    "fat": 10.5,
+    "carbs": 86
   },
   {
     "id": "042536",
@@ -509,7 +581,7 @@
     "url": "https://www.sej.co.jp/products/a/item/043274/kanto/",
     "name": "手巻寿司 海老マヨネーズ巻",
     "price": 257,
-    "area": "茨城県、栃木県、群馬県、埼玉県、山梨県、長野県",
+    "area": "茨城県、栃木県、群馬県、埼玉県",
     "calories": 223,
     "protein": 4.3,
     "fat": 8.2,
@@ -648,18 +720,6 @@
     "carbs": 37.8
   },
   {
-    "id": "043840",
-    "category": "onigiri",
-    "url": "https://www.sej.co.jp/products/a/item/043840/kanto/",
-    "name": "銀しゃりむすび 紀州南高梅",
-    "price": 160,
-    "area": "千葉県",
-    "calories": 172,
-    "protein": 2.5,
-    "fat": 0.8,
-    "carbs": 39.5
-  },
-  {
     "id": "043849",
     "category": "onigiri",
     "url": "https://www.sej.co.jp/products/a/item/043849/kanto/",
@@ -682,18 +742,6 @@
     "protein": 4,
     "fat": 2.9,
     "carbs": 35.3
-  },
-  {
-    "id": "043924",
-    "category": "bento",
-    "url": "https://www.sej.co.jp/products/a/item/043924/kanto/",
-    "name": "焼き鮭御飯(もち麦)",
-    "price": 430,
-    "area": "茨城県",
-    "calories": 287,
-    "protein": 10.5,
-    "fat": 5.1,
-    "carbs": 51.9
   },
   {
     "id": "044071",
@@ -816,30 +864,6 @@
     "carbs": 39.1
   },
   {
-    "id": "044455",
-    "category": "bento",
-    "url": "https://www.sej.co.jp/products/a/item/044455/kanto/",
-    "name": "ガーリックオニオンのグリルチキン弁当",
-    "price": 700,
-    "area": "栃木県",
-    "calories": 593,
-    "protein": 32.6,
-    "fat": 11.8,
-    "carbs": 91.6
-  },
-  {
-    "id": "044497",
-    "category": "bento",
-    "url": "https://www.sej.co.jp/products/a/item/044497/kanto/",
-    "name": "バター香る海老ピラフ",
-    "price": 497,
-    "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州、沖縄",
-    "calories": 584,
-    "protein": 13.2,
-    "fat": 16.8,
-    "carbs": 96.6
-  },
-  {
     "id": "044502",
     "category": "bento",
     "url": "https://www.sej.co.jp/products/a/item/044502/kanto/",
@@ -917,7 +941,7 @@
     "url": "https://www.sej.co.jp/products/a/item/044558/kanto/",
     "name": "だしむすび たまご醤油",
     "price": 181,
-    "area": "埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、東海、近畿",
+    "area": "埼玉県、千葉県、東京都、神奈川県、東海",
     "calories": 206,
     "protein": 4.8,
     "fat": 4,
@@ -965,7 +989,7 @@
     "url": "https://www.sej.co.jp/products/a/item/044569/kanto/",
     "name": "鶏だしの旨み ふわっとろ親子丼",
     "price": 594,
-    "area": "北海道、関東、山梨県、長野県、中国、四国、沖縄",
+    "area": "関東、山梨県、長野県、中国、四国、沖縄",
     "calories": 517,
     "protein": 19.9,
     "fat": 9.6,
@@ -1013,7 +1037,7 @@
     "url": "https://www.sej.co.jp/products/a/item/044661/kanto/",
     "name": "熟成ダレの牛カルビ弁当",
     "price": 670,
-    "area": "関東、新潟県、北陸、岐阜県、愛知県、三重県、近畿、鳥取県、島根県、岡山県、広島県、四国",
+    "area": "関東、新潟県、北陸、岐阜県、愛知県、三重県、鳥取県、島根県、岡山県、広島県、四国",
     "calories": 753,
     "protein": 16.1,
     "fat": 25.2,
@@ -1054,18 +1078,6 @@
     "protein": 5.2,
     "fat": 2.3,
     "carbs": 38
-  },
-  {
-    "id": "044678",
-    "category": "onigiri",
-    "url": "https://www.sej.co.jp/products/a/item/044678/kanto/",
-    "name": "直巻もち麦おむすび ツナ明太マヨネーズ",
-    "price": 171,
-    "area": "埼玉県、千葉県、東京都、神奈川県、山梨県、長野県",
-    "calories": 189,
-    "protein": 5.1,
-    "fat": 4.2,
-    "carbs": 34.3
   },
   {
     "id": "044706",
@@ -1126,30 +1138,6 @@
     "protein": 13.2,
     "fat": 13,
     "carbs": 66.8
-  },
-  {
-    "id": "044838",
-    "category": "onigiri",
-    "url": "https://www.sej.co.jp/products/a/item/044838/kanto/",
-    "name": "鶏めしおむすび 房総ハーブ鶏使用",
-    "price": 181,
-    "area": "千葉県",
-    "calories": 187,
-    "protein": 6,
-    "fat": 1.6,
-    "carbs": 38.2
-  },
-  {
-    "id": "044839",
-    "category": "onigiri",
-    "url": "https://www.sej.co.jp/products/a/item/044839/kanto/",
-    "name": "鶏めしおむすび 房総ハーブ鶏使用",
-    "price": 181,
-    "area": "千葉県",
-    "calories": 187,
-    "protein": 6,
-    "fat": 1.6,
-    "carbs": 38.2
   },
   {
     "id": "044866",
@@ -1253,7 +1241,7 @@
     "url": "https://www.sej.co.jp/products/a/item/044997/kanto/",
     "name": "鶏照り焼きとだしごはん(もち麦)",
     "price": 464,
-    "area": "北海道、宮城県、山形県、福島県、関東、甲信越、北陸、東海、中国、九州",
+    "area": "北海道、宮城県、山形県、福島県、栃木県、群馬県、埼玉県、山梨県、長野県、中国、沖縄",
     "calories": 376,
     "protein": 17.2,
     "fat": 9.1,
@@ -1265,7 +1253,7 @@
     "url": "https://www.sej.co.jp/products/a/item/045034/kanto/",
     "name": "弁当おむすび かつ丼",
     "price": 268,
-    "area": "埼玉県、千葉県、東京都、神奈川県、静岡県、中国、四国、沖縄",
+    "area": "東北、関東、沖縄",
     "calories": 315,
     "protein": 8.6,
     "fat": 9.8,
@@ -1284,24 +1272,12 @@
     "carbs": 37.6
   },
   {
-    "id": "045038",
-    "category": "onigiri",
-    "url": "https://www.sej.co.jp/products/a/item/045038/kanto/",
-    "name": "弁当おむすび ねぎ塩豚カルビもち麦使用",
-    "price": 214,
-    "area": "北海道、関東、山梨県、長野県、静岡県、近畿、中国、四国、九州",
-    "calories": 240,
-    "protein": 6.4,
-    "fat": 7.9,
-    "carbs": 37.3
-  },
-  {
     "id": "045053",
     "category": "onigiri",
     "url": "https://www.sej.co.jp/products/a/item/045053/kanto/",
     "name": "おおきなおむすび 枝豆としゃけ",
     "price": 238,
-    "area": "埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、北陸、近畿、島根県、広島県、山口県、九州",
+    "area": "埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、北陸、島根県、広島県、山口県、九州、沖縄",
     "calories": 253,
     "protein": 6,
     "fat": 2.6,
@@ -1368,18 +1344,6 @@
     "carbs": 33.9
   },
   {
-    "id": "053904",
-    "category": "sandwich",
-    "url": "https://www.sej.co.jp/products/a/item/053904/kanto/",
-    "name": "ブリトーバターチキンカレー",
-    "price": 311,
-    "area": "東北、茨城県、栃木県、群馬県、埼玉県、沖縄",
-    "calories": 289,
-    "protein": 13.5,
-    "fat": 11.8,
-    "carbs": 32.9
-  },
-  {
     "id": "054001",
     "category": "sandwich",
     "url": "https://www.sej.co.jp/products/a/item/054001/kanto/",
@@ -1397,7 +1361,7 @@
     "url": "https://www.sej.co.jp/products/a/item/054009/kanto/",
     "name": "バゲット スパイシーチキンケバブ",
     "price": 356,
-    "area": "茨城県、栃木県、群馬県、埼玉県、東海",
+    "area": "茨城県、栃木県、群馬県、埼玉県",
     "calories": 398,
     "protein": 16.4,
     "fat": 23.2,
@@ -1409,7 +1373,7 @@
     "url": "https://www.sej.co.jp/products/a/item/054012/kanto/",
     "name": "ソフトサラミとボロニアのシャキシャキレタス",
     "price": 389,
-    "area": "関東、甲信越、北陸、東海、近畿、九州",
+    "area": "関東、甲信越、近畿",
     "calories": 350,
     "protein": 9.8,
     "fat": 21.3,
@@ -1426,18 +1390,6 @@
     "protein": 12,
     "fat": 21.1,
     "carbs": 31.9
-  },
-  {
-    "id": "054024",
-    "category": "sandwich",
-    "url": "https://www.sej.co.jp/products/a/item/054024/kanto/",
-    "name": "タルタル海老カツサンド",
-    "price": 482,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 451,
-    "protein": 13,
-    "fat": 24.4,
-    "carbs": 45.9
   },
   {
     "id": "054025",
@@ -1565,7 +1517,7 @@
     "url": "https://www.sej.co.jp/products/a/item/054039/kanto/",
     "name": "たまご&ツナサンド",
     "price": 300,
-    "area": "東北、埼玉県、千葉県、東京都、神奈川県、甲信越、北陸、岐阜県、愛知県、三重県、近畿、中国、四国、九州、沖縄",
+    "area": "東北、埼玉県、千葉県、東京都、神奈川県、甲信越、北陸、岐阜県、愛知県、三重県、中国、四国、九州、沖縄",
     "calories": 339,
     "protein": 10.6,
     "fat": 21.4,
@@ -1716,6 +1668,18 @@
     "carbs": 32.6
   },
   {
+    "id": "054142",
+    "category": "sandwich",
+    "url": "https://www.sej.co.jp/products/a/item/054142/kanto/",
+    "name": "てりやきソースのチキンバーガー",
+    "price": 421,
+    "area": "茨城県、栃木県、群馬県、埼玉県",
+    "calories": 395,
+    "protein": 26.2,
+    "fat": 18.4,
+    "carbs": 32.1
+  },
+  {
     "id": "054143",
     "category": "sandwich",
     "url": "https://www.sej.co.jp/products/a/item/054143/kanto/",
@@ -1733,7 +1697,7 @@
     "url": "https://www.sej.co.jp/products/a/item/054144/kanto/",
     "name": "北海道産きたあかり使用ハムポテトロール",
     "price": 160,
-    "area": "東北、埼玉県、千葉県、東京都、神奈川県、甲信越、北陸、東海、近畿、中国、四国、九州",
+    "area": "埼玉県、千葉県、東京都、神奈川県、新潟県、長野県、北陸、東海、近畿、中国、四国、九州",
     "calories": 213,
     "protein": 6,
     "fat": 8.8,
@@ -1757,7 +1721,7 @@
     "url": "https://www.sej.co.jp/products/a/item/054146/kanto/",
     "name": "やみつき旨辛チキンロール",
     "price": 378,
-    "area": "北海道、東北、関東、甲信越、静岡県、近畿、中国、四国、九州",
+    "area": "東北、埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、東海、近畿、中国、四国、九州",
     "calories": 436,
     "protein": 16,
     "fat": 20.3,
@@ -1769,7 +1733,7 @@
     "url": "https://www.sej.co.jp/products/a/item/054147/kanto/",
     "name": "バゲット パストラミ&カマンベール",
     "price": 430,
-    "area": "栃木県、群馬県、埼玉県、千葉県、東京都、神奈川県、東海、中国、四国",
+    "area": "栃木県、群馬県、埼玉県、東海、中国、四国",
     "calories": 311,
     "protein": 13.6,
     "fat": 16.1,
@@ -1800,12 +1764,60 @@
     "carbs": 23.5
   },
   {
+    "id": "054155",
+    "category": "sandwich",
+    "url": "https://www.sej.co.jp/products/a/item/054155/kanto/",
+    "name": "アメリカンクラブハウスサンド",
+    "price": 529,
+    "area": "青森県、岩手県、宮城県、秋田県、山形県、関東、甲信越、北陸、東海、中国、四国、九州、沖縄",
+    "calories": 374,
+    "protein": 13.7,
+    "fat": 22.1,
+    "carbs": 31.2
+  },
+  {
+    "id": "054156",
+    "category": "sandwich",
+    "url": "https://www.sej.co.jp/products/a/item/054156/kanto/",
+    "name": "ちいかわ ハチワレのトルティーヤ巻き巻き",
+    "price": 322,
+    "area": "関東",
+    "calories": 279,
+    "protein": 6.5,
+    "fat": 16,
+    "carbs": 30
+  },
+  {
+    "id": "054157",
+    "category": "sandwich",
+    "url": "https://www.sej.co.jp/products/a/item/054157/kanto/",
+    "name": "たんぱく質が摂れるチキンロール",
+    "price": 454,
+    "area": "宮城県、山形県、福島県、関東、東海、中国、四国",
+    "calories": 259,
+    "protein": 31,
+    "fat": 5.5,
+    "carbs": 22.8
+  },
+  {
+    "id": "054158",
+    "category": "sandwich",
+    "url": "https://www.sej.co.jp/products/a/item/054158/kanto/",
+    "name": "コク旨たまごサラダロール",
+    "price": 149,
+    "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+    "calories": 280,
+    "protein": 6.8,
+    "fat": 19,
+    "carbs": 21.1
+  },
+  {
     "id": "054160",
     "category": "sandwich",
     "url": "https://www.sej.co.jp/products/a/item/054160/kanto/",
     "name": "チーズドッグ",
     "price": 292,
-    "area": "埼玉県、千葉県、東京都、神奈川県",
+    "area": "北海道、東北、関東、山梨県、長野県、東海、近畿、中国、四国、九州",
     "calories": 290,
     "protein": 10.9,
     "fat": 17.6,
@@ -1822,18 +1834,6 @@
     "protein": 9.3,
     "fat": 12.6,
     "carbs": 90.4
-  },
-  {
-    "id": "090915",
-    "category": "men",
-    "url": "https://www.sej.co.jp/products/a/item/090915/kanto/",
-    "name": "ねぎ油香る もやし醤油ラーメン",
-    "price": 497,
-    "area": "青森県、岩手県、秋田県、埼玉県、千葉県、東京都、神奈川県、静岡県、近畿",
-    "calories": 449,
-    "protein": 26.6,
-    "fat": 8.3,
-    "carbs": 70.9
   },
   {
     "id": "091103",
@@ -1913,7 +1913,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091711/kanto/",
     "name": "明太子と大葉の和風パスタ",
     "price": 464,
-    "area": "北海道、茨城県、埼玉県、千葉県、東京都、神奈川県",
+    "area": "茨城県、埼玉県、千葉県、東京都、神奈川県",
     "calories": 393,
     "protein": 17.8,
     "fat": 7.9,
@@ -1980,6 +1980,18 @@
     "carbs": 132
   },
   {
+    "id": "091771",
+    "category": "men",
+    "url": "https://www.sej.co.jp/products/a/item/091771/kanto/",
+    "name": "黒舞茸天そば 栃木県産そば粉使用",
+    "price": 646,
+    "area": "茨城県、栃木県、群馬県、埼玉県",
+    "calories": 425,
+    "protein": 16.6,
+    "fat": 13.2,
+    "carbs": 63.4
+  },
+  {
     "id": "091776",
     "category": "pasta",
     "url": "https://www.sej.co.jp/products/a/item/091776/kanto/",
@@ -2009,7 +2021,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091798/kanto/",
     "name": "黒マー油香る 濃厚豚骨焼ラーメン",
     "price": 594,
-    "area": "関東、近畿",
+    "area": "関東、山梨県、長野県",
     "calories": 629,
     "protein": 27,
     "fat": 18.3,
@@ -2021,7 +2033,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091799/kanto/",
     "name": "コク旨ちゃんぽん",
     "price": 354,
-    "area": "埼玉県、千葉県、東京都、神奈川県、鳥取県、島根県、岡山県、広島県",
+    "area": "埼玉県、千葉県、東京都、神奈川県",
     "calories": 258,
     "protein": 12.5,
     "fat": 5.3,
@@ -2050,18 +2062,6 @@
     "protein": 21,
     "fat": 20.7,
     "carbs": 79.4
-  },
-  {
-    "id": "091811",
-    "category": "gratin",
-    "url": "https://www.sej.co.jp/products/a/item/091811/kanto/",
-    "name": "かぼちゃグラタン 北海道産チーズ使用",
-    "price": 518,
-    "area": "関東、甲信越、北陸、東海",
-    "calories": 395,
-    "protein": 14.5,
-    "fat": 15.7,
-    "carbs": 51.6
   },
   {
     "id": "091814",
@@ -2122,18 +2122,6 @@
     "protein": 28,
     "fat": 14.5,
     "carbs": 70.1
-  },
-  {
-    "id": "091859",
-    "category": "men",
-    "url": "https://www.sej.co.jp/products/a/item/091859/kanto/",
-    "name": "目玉焼き入りソース焼そばイカ天のせ",
-    "price": 497,
-    "area": "茨城県、栃木県、群馬県、埼玉県、山梨県、長野県",
-    "calories": 613,
-    "protein": 20.2,
-    "fat": 22.1,
-    "carbs": 85.2
   },
   {
     "id": "091860",
@@ -2225,7 +2213,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091887/kanto/",
     "name": "鰹香る旨みつゆわかめそば",
     "price": 464,
-    "area": "関東、近畿、鳥取県、島根県、岡山県、広島県、四国、沖縄",
+    "area": "関東、近畿、鳥取県、島根県、岡山県、広島県、沖縄",
     "calories": 280,
     "protein": 17.2,
     "fat": 2.8,
@@ -2280,24 +2268,12 @@
     "carbs": 74.9
   },
   {
-    "id": "091893",
-    "category": "gratin",
-    "url": "https://www.sej.co.jp/products/a/item/091893/kanto/",
-    "name": "チーズの虜 きのこクリーム焼きパスタ",
-    "price": 646,
-    "area": "北海道、東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
-    "calories": 602,
-    "protein": 26.8,
-    "fat": 25.6,
-    "carbs": 69.7
-  },
-  {
     "id": "091894",
     "category": "pasta",
     "url": "https://www.sej.co.jp/products/a/item/091894/kanto/",
     "name": "ガーリックトマトソースの山盛パスタ",
     "price": 594,
-    "area": "東北、茨城県、埼玉県、千葉県、東京都、神奈川県",
+    "area": "茨城県、埼玉県、千葉県、東京都、神奈川県",
     "calories": 773,
     "protein": 29.1,
     "fat": 23.9,
@@ -2321,7 +2297,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091956/kanto/",
     "name": "ラーメンWalker監修 博多豚骨×札幌味噌ラーメン",
     "price": 626,
-    "area": "埼玉県、千葉県、東京都、神奈川県、岐阜県、愛知県、三重県、沖縄",
+    "area": "埼玉県、千葉県、東京都、神奈川県、沖縄",
     "calories": 566,
     "protein": 33.2,
     "fat": 22.9,
@@ -2345,7 +2321,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091958/kanto/",
     "name": "チーズの虜 クリーミーポテト焼き",
     "price": 322,
-    "area": "関東、甲信越、北陸、東海、近畿、中国、四国",
+    "area": "関東、甲信越、北陸、東海、近畿、鳥取県、島根県、岡山県、広島県、四国",
     "calories": 181,
     "protein": 7.4,
     "fat": 9,
@@ -2369,7 +2345,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091961/kanto/",
     "name": "あつあつオーブン焼きもち明太子チーズもんじゃ",
     "price": 300,
-    "area": "北海道、東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+    "area": "北海道、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
     "calories": 153,
     "protein": 5.2,
     "fat": 8.3,
@@ -2386,18 +2362,6 @@
     "protein": 18.5,
     "fat": 14.8,
     "carbs": 44.6
-  },
-  {
-    "id": "091964",
-    "category": "pasta",
-    "url": "https://www.sej.co.jp/products/a/item/091964/kanto/",
-    "name": "ハンバーグと目玉焼きのナポリタン",
-    "price": 700,
-    "area": "関東、近畿、九州",
-    "calories": 740,
-    "protein": 33.8,
-    "fat": 24.4,
-    "carbs": 100.8
   },
   {
     "id": "091967",
@@ -2417,7 +2381,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091987/kanto/",
     "name": "飯田商店監修 飯田将太のチャーシュー麺",
     "price": 700,
-    "area": "埼玉県、千葉県、東京都、神奈川県、東海、近畿、鳥取県、島根県、岡山県、広島県、沖縄",
+    "area": "埼玉県、千葉県、東京都、神奈川県、東海、沖縄",
     "calories": 475,
     "protein": 29.8,
     "fat": 9.4,
@@ -2441,7 +2405,7 @@
     "url": "https://www.sej.co.jp/products/a/item/091992/kanto/",
     "name": "スープに沼る ボンゴレスープパスタ",
     "price": 572,
-    "area": "北海道、東北、茨城県、埼玉県、千葉県、東京都、神奈川県、甲信越、北陸、岐阜県、愛知県、三重県、近畿、中国、四国、九州",
+    "area": "北海道、東北、茨城県、埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、岐阜県、愛知県、三重県、近畿、鳥取県、島根県、岡山県、広島県、四国、九州",
     "calories": 403,
     "protein": 20.2,
     "fat": 13.7,
@@ -2513,7 +2477,7 @@
     "url": "https://www.sej.co.jp/products/a/item/092033/kanto/",
     "name": "蟹の旨み広がるトマトクリームパスタ",
     "price": 646,
-    "area": "東北、関東、山梨県、長野県、鳥取県、島根県、岡山県、広島県、四国、九州",
+    "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
     "calories": 496,
     "protein": 24.4,
     "fat": 13.4,
@@ -2590,6 +2554,54 @@
     "protein": 21.3,
     "fat": 6.4,
     "carbs": 56.2
+  },
+  {
+    "id": "092074",
+    "category": "pasta",
+    "url": "https://www.sej.co.jp/products/a/item/092074/kanto/",
+    "name": "ほうれん草とベーコンのバター醤油パスタ",
+    "price": 538,
+    "area": "東北、茨城県、埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、近畿、鳥取県、島根県、岡山県、広島県、四国",
+    "calories": 475,
+    "protein": 20.6,
+    "fat": 12.4,
+    "carbs": 73.2
+  },
+  {
+    "id": "092095",
+    "category": "men",
+    "url": "https://www.sej.co.jp/products/a/item/092095/kanto/",
+    "name": "1/2日分の野菜が摂れる 濃厚焼ちゃんぽん",
+    "price": 594,
+    "area": "埼玉県、千葉県、東京都、神奈川県",
+    "calories": 455,
+    "protein": 18.2,
+    "fat": 14.9,
+    "carbs": 65.8
+  },
+  {
+    "id": "092097",
+    "category": "men",
+    "url": "https://www.sej.co.jp/products/a/item/092097/kanto/",
+    "name": "札幌すみれ監修 濃厚しおラーメン",
+    "price": 626,
+    "area": "埼玉県、千葉県、東京都、神奈川県、静岡県",
+    "calories": 567,
+    "protein": 27.3,
+    "fat": 11.2,
+    "carbs": 91.5
+  },
+  {
+    "id": "092099",
+    "category": "men",
+    "url": "https://www.sej.co.jp/products/a/item/092099/kanto/",
+    "name": "まろやかごま豆乳の豚しゃぶうどん",
+    "price": 594,
+    "area": "埼玉県、千葉県、東京都、神奈川県",
+    "calories": 534,
+    "protein": 29.2,
+    "fat": 17.3,
+    "carbs": 68.7
   },
   {
     "id": "100062",
@@ -2784,18 +2796,6 @@
     "carbs": 19.4
   },
   {
-    "id": "100923",
-    "category": "dailydish",
-    "url": "https://www.sej.co.jp/products/a/item/100923/kanto/",
-    "name": "ぽん酢で食べる豚もやし",
-    "price": 387,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 85,
-    "protein": 11.1,
-    "fat": 2.3,
-    "carbs": 6.1
-  },
-  {
     "id": "100946",
     "category": "dailydish",
     "url": "https://www.sej.co.jp/products/a/item/100946/kanto/",
@@ -2837,7 +2837,7 @@
     "url": "https://www.sej.co.jp/products/a/item/100959/kanto/",
     "name": "長芋わさび醤油仕立て",
     "price": 300,
-    "area": "東北、茨城県、埼玉県、千葉県、東京都、神奈川県、東海",
+    "area": "東北、茨城県、埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、東海",
     "calories": 69,
     "protein": 2.5,
     "fat": 0.2,
@@ -2849,7 +2849,7 @@
     "url": "https://www.sej.co.jp/products/a/item/100961/kanto/",
     "name": "たんぱく質が摂れる香り箱とツナのサラダ",
     "price": 473,
-    "area": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、東海、近畿、中国、四国",
+    "area": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、東海、中国",
     "calories": 188,
     "protein": 17.5,
     "fat": 8.1,
@@ -3132,6 +3132,18 @@
     "carbs": 0
   },
   {
+    "id": "101696",
+    "category": "salad",
+    "url": "https://www.sej.co.jp/products/a/item/101696/kanto/",
+    "name": "たんぱく質が摂れるペッパーグリルチキンのサラダ",
+    "price": 430,
+    "area": "茨城県、栃木県、群馬県、埼玉県",
+    "calories": 224,
+    "protein": 21.5,
+    "fat": 13,
+    "carbs": 6.3
+  },
+  {
     "id": "101813",
     "category": "dailydish",
     "url": "https://www.sej.co.jp/products/a/item/101813/kanto/",
@@ -3377,7 +3389,7 @@
     "url": "https://www.sej.co.jp/products/a/item/102399/kanto/",
     "name": "北海道産豚レバー使用 レバニラ",
     "price": 430,
-    "area": "東北、埼玉県、千葉県、東京都、神奈川県、中国、四国",
+    "area": "東北、埼玉県、千葉県、東京都、神奈川県、中国、四国、九州",
     "calories": 258,
     "protein": 26.7,
     "fat": 8.9,
@@ -3569,7 +3581,7 @@
     "url": "https://www.sej.co.jp/products/a/item/103017/kanto/",
     "name": "旨塩 野菜たっぷりタンメンスープ",
     "price": 322,
-    "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国",
+    "area": "東北、関東、甲信越、静岡県、近畿、中国、四国",
     "calories": 146,
     "protein": 8.2,
     "fat": 9.4,
@@ -3646,18 +3658,6 @@
     "protein": 7.6,
     "fat": 10.4,
     "carbs": 8.1
-  },
-  {
-    "id": "103039",
-    "category": "dailydish",
-    "url": "https://www.sej.co.jp/products/a/item/103039/kanto/",
-    "name": "豚ホルモンミックス",
-    "price": 333,
-    "area": "東京都、神奈川県、山梨県、長野県",
-    "calories": 283,
-    "protein": 10.1,
-    "fat": 25.9,
-    "carbs": 2.6
   },
   {
     "id": "103042",
@@ -3809,7 +3809,7 @@
     "url": "https://www.sej.co.jp/products/a/item/103451/kanto/",
     "name": "1/3日分の野菜がとれるキャベツの浅漬け",
     "price": 214,
-    "area": "北海道、東北、茨城県、埼玉県、千葉県、東京都、神奈川県、甲信越、北陸、静岡県、中国、四国、九州",
+    "area": "北海道、東北、茨城県、埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、静岡県、中国、四国、九州",
     "calories": 32,
     "protein": 2.1,
     "fat": 0.1,
@@ -4049,7 +4049,7 @@
     "url": "https://www.sej.co.jp/products/a/item/103886/kanto/",
     "name": "旨辛スンドゥブ",
     "price": 387,
-    "area": "東北、関東、静岡県",
+    "area": "埼玉県、千葉県、東京都、神奈川県、静岡県",
     "calories": 162,
     "protein": 14,
     "fat": 6.5,
@@ -4097,7 +4097,7 @@
     "url": "https://www.sej.co.jp/products/a/item/103935/kanto/",
     "name": "1/3日分の野菜 もっちり餃子の中華スープ",
     "price": 365,
-    "area": "東北、関東、静岡県、鳥取県、島根県、岡山県、広島県、四国",
+    "area": "関東、静岡県、鳥取県、島根県、岡山県、広島県、四国",
     "calories": 183,
     "protein": 9.7,
     "fat": 9.7,
@@ -4397,7 +4397,7 @@
     "url": "https://www.sej.co.jp/products/a/item/105530/kanto/",
     "name": "たんぱく質が摂れる 参鶏湯(サムゲタン)",
     "price": 387,
-    "area": "埼玉県、千葉県、東京都、神奈川県、北陸、東海、近畿、中国、四国、九州、沖縄",
+    "area": "埼玉県、千葉県、東京都、神奈川県、静岡県、近畿、中国、四国、九州、沖縄",
     "calories": 211,
     "protein": 20,
     "fat": 5.1,
@@ -4438,18 +4438,6 @@
     "protein": 10.1,
     "fat": 9.9,
     "carbs": 42.9
-  },
-  {
-    "id": "105636",
-    "category": "salad",
-    "url": "https://www.sej.co.jp/products/a/item/105636/kanto/",
-    "name": "小松菜のおひたし",
-    "price": 279,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 78,
-    "protein": 5.7,
-    "fat": 3.3,
-    "carbs": 7.2
   },
   {
     "id": "105662",
@@ -4548,18 +4536,6 @@
     "carbs": 36.6
   },
   {
-    "id": "105724",
-    "category": "salad",
-    "url": "https://www.sej.co.jp/products/a/item/105724/kanto/",
-    "name": "塩昆布で食べる おつまみかぶ胡瓜",
-    "price": 257,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 45,
-    "protein": 1.9,
-    "fat": 0.8,
-    "carbs": 8.5
-  },
-  {
     "id": "105747",
     "category": "dailydish",
     "url": "https://www.sej.co.jp/products/a/item/105747/kanto/",
@@ -4632,18 +4608,6 @@
     "carbs": 22.2
   },
   {
-    "id": "105776",
-    "category": "salad",
-    "url": "https://www.sej.co.jp/products/a/item/105776/kanto/",
-    "name": "冷たいまま食べる いもフライ",
-    "price": 257,
-    "area": "茨城県、栃木県、群馬県、埼玉県",
-    "calories": 218,
-    "protein": 2.9,
-    "fat": 9,
-    "carbs": 32.3
-  },
-  {
     "id": "105781",
     "category": "salad",
     "url": "https://www.sej.co.jp/products/a/item/105781/kanto/",
@@ -4661,7 +4625,7 @@
     "url": "https://www.sej.co.jp/products/a/item/105784/kanto/",
     "name": "ザーサイと食べるピリ辛ラー油白菜",
     "price": 214,
-    "area": "北海道、東北、埼玉県、千葉県、東京都、神奈川県、東海、中国、四国",
+    "area": "北海道、東北、関東、東海",
     "calories": 56,
     "protein": 2.1,
     "fat": 2.9,
@@ -4764,30 +4728,6 @@
     "carbs": 15
   },
   {
-    "id": "105890",
-    "category": "dailydish",
-    "url": "https://www.sej.co.jp/products/a/item/105890/kanto/",
-    "name": "柚子とおだしでたべる野菜豚しゃぶ鍋",
-    "price": 559,
-    "area": "東北、関東、甲信越、北陸、東海、四国、九州",
-    "calories": 177,
-    "protein": 16.8,
-    "fat": 9.2,
-    "carbs": 8.8
-  },
-  {
-    "id": "105903",
-    "category": "salad",
-    "url": "https://www.sej.co.jp/products/a/item/105903/kanto/",
-    "name": "ごま油香る中華くらげのサラダ",
-    "price": 279,
-    "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
-    "calories": 111,
-    "protein": 4.8,
-    "fat": 5.1,
-    "carbs": 11.9
-  },
-  {
     "id": "105915",
     "category": "salad",
     "url": "https://www.sej.co.jp/products/a/item/105915/kanto/",
@@ -4817,7 +4757,7 @@
     "url": "https://www.sej.co.jp/products/a/item/105936/kanto/",
     "name": "半熟煮玉子チャーシューと旨辛メンマ",
     "price": 322,
-    "area": "東北、関東、石川県、福井県、東海、近畿",
+    "area": "関東、石川県、福井県、東海、近畿",
     "calories": 79,
     "protein": 7.3,
     "fat": 4,
@@ -4853,7 +4793,7 @@
     "url": "https://www.sej.co.jp/products/a/item/105956/kanto/",
     "name": "シャキシャキ水菜のおひたし 茨城県産水菜使用",
     "price": 257,
-    "area": "茨城県、栃木県、群馬県",
+    "area": "茨城県、栃木県、群馬県、埼玉県",
     "calories": 50,
     "protein": 3.2,
     "fat": 2.2,
@@ -4877,7 +4817,7 @@
     "url": "https://www.sej.co.jp/products/a/item/106010/kanto/",
     "name": "あおさ豆腐",
     "price": 268,
-    "area": "東北、関東、新潟県、山梨県、北陸、東海",
+    "area": "東北、埼玉県、千葉県、東京都、神奈川県、新潟県、山梨県、静岡県",
     "calories": 159,
     "protein": 15.1,
     "fat": 7.1,
@@ -4956,16 +4896,40 @@
     "carbs": 15.6
   },
   {
-    "id": "106090",
+    "id": "106092",
     "category": "salad",
-    "url": "https://www.sej.co.jp/products/a/item/106090/kanto/",
-    "name": "かぶとサーモンのフレンチサラダ",
+    "url": "https://www.sej.co.jp/products/a/item/106092/kanto/",
+    "name": "緑黄色野菜がとれる ほうれん草の胡麻和え",
+    "price": 257,
+    "area": "関東、石川県、福井県、岐阜県、愛知県、三重県、鳥取県、島根県、岡山県、広島県",
+    "calories": 146,
+    "protein": 5.4,
+    "fat": 9.8,
+    "carbs": 11.5
+  },
+  {
+    "id": "106096",
+    "category": "salad",
+    "url": "https://www.sej.co.jp/products/a/item/106096/kanto/",
+    "name": "ピリッ!とからっキュウ",
     "price": 322,
-    "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
-    "calories": 103,
-    "protein": 6.3,
-    "fat": 6.6,
-    "carbs": 5.5
+    "area": "茨城県、栃木県、群馬県、埼玉県",
+    "calories": 26,
+    "protein": 1.3,
+    "fat": 0.5,
+    "carbs": 4.6
+  },
+  {
+    "id": "106097",
+    "category": "salad",
+    "url": "https://www.sej.co.jp/products/a/item/106097/kanto/",
+    "name": "香味ねぎと合鴨パストラミ",
+    "price": 322,
+    "area": "東北、茨城県、栃木県、群馬県、埼玉県、静岡県、沖縄",
+    "calories": 115,
+    "protein": 10.6,
+    "fat": 7.4,
+    "carbs": 1.6
   },
   {
     "id": "106098",
@@ -4973,11 +4937,23 @@
     "url": "https://www.sej.co.jp/products/a/item/106098/kanto/",
     "name": "手包みロールキャベツ入りポトフ",
     "price": 495,
-    "area": "北海道、東北、関東、新潟県、北陸、東海、近畿、中国、四国、九州、沖縄",
+    "area": "北海道、東北、関東、新潟県、北陸、東海、近畿、島根県、広島県、山口県、九州、沖縄",
     "calories": 152,
     "protein": 11.2,
     "fat": 6.3,
     "carbs": 14.4
+  },
+  {
+    "id": "106195",
+    "category": "dailydish",
+    "url": "https://www.sej.co.jp/products/a/item/106195/kanto/",
+    "name": "柚子香るぽん酢の豚もやし",
+    "price": 428,
+    "area": "東北、埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、北陸、東海",
+    "calories": 126,
+    "protein": 9.6,
+    "fat": 7.5,
+    "carbs": 7.2
   },
   {
     "id": "106611",
@@ -5093,7 +5069,7 @@
     "url": "https://www.sej.co.jp/products/a/item/120050/kanto/",
     "name": "おでん お餅の巾着",
     "price": 211,
-    "area": "関東、山梨県、北陸、東海、近畿、中国、四国、九州、沖縄",
+    "area": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州、沖縄",
     "calories": 96,
     "protein": 4.9,
     "fat": 3.1,
@@ -5664,18 +5640,6 @@
     "carbs": 35.2
   },
   {
-    "id": "150831",
-    "category": "hotsnack",
-    "url": "https://www.sej.co.jp/products/a/item/150831/kanto/",
-    "name": "北海道産コーンのマカロニグラパン",
-    "price": 190,
-    "area": "神奈川県",
-    "calories": 339,
-    "protein": 7,
-    "fat": 18.9,
-    "carbs": 36.5
-  },
-  {
     "id": "150832",
     "category": "hotsnack",
     "url": "https://www.sej.co.jp/products/a/item/150832/kanto/",
@@ -5710,18 +5674,6 @@
     "protein": 8.7,
     "fat": 16.3,
     "carbs": 19.4
-  },
-  {
-    "id": "150862",
-    "category": "chukaman",
-    "url": "https://www.sej.co.jp/products/a/item/150862/kanto/",
-    "name": "たまごっちのチーズ肉まん",
-    "price": 199,
-    "area": "全国",
-    "calories": 201,
-    "protein": 7.7,
-    "fat": 6.6,
-    "carbs": 28.4
   },
   {
     "id": "250044",
@@ -5861,7 +5813,7 @@
     "url": "https://www.sej.co.jp/products/a/item/251372/kanto/",
     "name": "ほうれん草の緑黄色野菜ミックス",
     "price": 205,
-    "area": "茨城県、栃木県、群馬県、埼玉県、千葉県、東京都",
+    "area": "関東",
     "calories": 37,
     "protein": 3,
     "fat": 0.8,

@@ -1379,6 +1379,34 @@
     ]
   },
   {
+    "id": "14052",
+    "name": "明星 チャルメラカップ 笑点 鯛だし醤油ラーメン",
+    "category": "regular",
+    "price": 272,
+    "url": "https://www.myojofoods.co.jp/products/items/14052/",
+    "calories": 291,
+    "protein": 6.5,
+    "fat": 11.9,
+    "carbs": 39.5,
+    "jans": [
+      "4902881419000"
+    ]
+  },
+  {
+    "id": "14053",
+    "name": "明星 チャルメラカップ 笑点 ふぐだし塩ラーメン",
+    "category": "regular",
+    "price": 272,
+    "url": "https://www.myojofoods.co.jp/products/items/14053/",
+    "calories": 300,
+    "protein": 7,
+    "fat": 12,
+    "carbs": 40.9,
+    "jans": [
+      "4902881419048"
+    ]
+  },
+  {
     "id": "8747",
     "name": "明星 チャルメラどんぶり 宮崎辛麺 (みやざきからめん)",
     "category": "regular",

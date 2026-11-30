@@ -1104,90 +1104,6 @@
     ]
   },
   {
-    "id": "206929",
-    "name": "汁なし黒い豚カレーうどん",
-    "category": "instant-cupnoodles",
-    "price": 268,
-    "url": "https://www.maruchan.co.jp/products/search/206929.html",
-    "calories": 377,
-    "protein": 7.3,
-    "fat": 17.4,
-    "carbs": 47.8,
-    "jans": [
-      "4901990384735"
-    ]
-  },
-  {
-    "id": "206930",
-    "name": "辛い豚汁うどん",
-    "category": "instant-cupnoodles",
-    "price": 268,
-    "url": "https://www.maruchan.co.jp/products/search/206930.html",
-    "calories": 399,
-    "protein": 9.2,
-    "fat": 19.1,
-    "carbs": 47.5,
-    "jans": [
-      "4901990384759"
-    ]
-  },
-  {
-    "id": "206931",
-    "name": "マルちゃん正麺 カップ 豚骨醤油",
-    "category": "instant-cupnoodles",
-    "price": 322,
-    "url": "https://www.maruchan.co.jp/products/search/206931.html",
-    "calories": 444,
-    "protein": 12.6,
-    "fat": 14.9,
-    "carbs": 64.8,
-    "jans": [
-      "4901990384773"
-    ]
-  },
-  {
-    "id": "206932",
-    "name": "まぜそば ごつ盛り 塩担々",
-    "category": "instant-cupnoodles",
-    "price": 0,
-    "url": "https://www.maruchan.co.jp/products/search/206932.html",
-    "calories": 542,
-    "protein": 10,
-    "fat": 30.2,
-    "carbs": 57.5,
-    "jans": [
-      "4901990384797"
-    ]
-  },
-  {
-    "id": "206933",
-    "name": "鴨だしきつねそば でか盛",
-    "category": "instant-cupnoodles",
-    "price": 339,
-    "url": "https://www.maruchan.co.jp/products/search/206933.html",
-    "calories": 680,
-    "protein": 22.2,
-    "fat": 30.4,
-    "carbs": 79.5,
-    "jans": [
-      "4901990384810"
-    ]
-  },
-  {
-    "id": "206934",
-    "name": "マジ盛 ごま豆乳担々麺",
-    "category": "instant-cupnoodles",
-    "price": 322,
-    "url": "https://www.maruchan.co.jp/products/search/206934.html",
-    "calories": 570,
-    "protein": 12.3,
-    "fat": 30.1,
-    "carbs": 62.4,
-    "jans": [
-      "4901990384834"
-    ]
-  },
-  {
     "id": "206946",
     "name": "MARUCHAN QTTA 背徳ブラック醤油",
     "category": "instant-cupnoodles",
@@ -1283,6 +1199,20 @@
     "carbs": 53.5,
     "jans": [
       "4901990385183"
+    ]
+  },
+  {
+    "id": "206954",
+    "name": "マルちゃん正麺 カップ 韓国風海鮮ちゃんぽん",
+    "category": "instant-cupnoodles",
+    "price": 339,
+    "url": "https://www.maruchan.co.jp/products/search/206954.html",
+    "calories": 375,
+    "protein": 10.7,
+    "fat": 7.6,
+    "carbs": 65.9,
+    "jans": [
+      "4901990385190"
     ]
   },
   {
@@ -1596,34 +1526,6 @@
     ]
   },
   {
-    "id": "211903",
-    "name": "マルちゃん正麺 豚だし醤油そば",
-    "category": "instant-noodles",
-    "price": 147,
-    "url": "https://www.maruchan.co.jp/products/search/211903.html",
-    "calories": 334,
-    "protein": 11.3,
-    "fat": 6.1,
-    "carbs": 58.5,
-    "jans": [
-      "4901990515245"
-    ]
-  },
-  {
-    "id": "211905",
-    "name": "マルちゃん正麺 貝だし塩そば",
-    "category": "instant-noodles",
-    "price": 147,
-    "url": "https://www.maruchan.co.jp/products/search/211905.html",
-    "calories": 336,
-    "protein": 9.1,
-    "fat": 5.5,
-    "carbs": 62.6,
-    "jans": [
-      "4901990515276"
-    ]
-  },
-  {
     "id": "220164",
     "name": "ワンタン とんこつ",
     "category": "soup",
@@ -1747,20 +1649,6 @@
     "carbs": 13.1,
     "jans": [
       "4901990052689"
-    ]
-  },
-  {
-    "id": "220226",
-    "name": "ホットワンタン にんにく黒しょうゆ味",
-    "category": "soup",
-    "price": 248,
-    "url": "https://www.maruchan.co.jp/products/search/220226.html",
-    "calories": 251,
-    "protein": 5.5,
-    "fat": 16.1,
-    "carbs": 21,
-    "jans": [
-      "4901990052726"
     ]
   },
   {

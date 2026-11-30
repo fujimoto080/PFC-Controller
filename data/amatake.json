@@ -77,10 +77,10 @@
     "carbs": 1.4
   },
   {
-    "id": "307191",
+    "id": "306891",
     "category": "salad_chicken",
-    "url": "https://ec.amatake.co.jp/shop/products/307191",
-    "name": "切り落としサラダチキン プレーン",
+    "url": "https://ec.amatake.co.jp/shop/products/306891",
+    "name": "切れてるサラダチキン プレーン",
     "price": 311,
     "calories": 112,
     "protein": 22.4,
@@ -196,28 +196,6 @@
     "protein": 18.9,
     "fat": 2.1,
     "carbs": 4.8
-  },
-  {
-    "id": "318601",
-    "category": "salad_chicken",
-    "url": "https://ec.amatake.co.jp/shop/products/318601",
-    "name": "サラダチキンスポーツ(常温)レモン",
-    "price": 348,
-    "calories": 62,
-    "protein": 10.7,
-    "fat": 1.8,
-    "carbs": 0.9
-  },
-  {
-    "id": "318602",
-    "category": "salad_chicken",
-    "url": "https://ec.amatake.co.jp/shop/products/318602",
-    "name": "サラダチキンスポーツ(常温)ペッパー",
-    "price": 348,
-    "calories": 64,
-    "protein": 10.6,
-    "fat": 1.9,
-    "carbs": 1.2
   },
   {
     "id": "319518",
