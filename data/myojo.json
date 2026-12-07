@@ -695,48 +695,6 @@
     ]
   },
   {
-    "id": "13806",
-    "name": "明星 一平ちゃん夜店の焼そば 大盛 レモン香る豚肉塩だれ味",
-    "category": "yakisoba_big",
-    "price": 387,
-    "url": "https://www.myojofoods.co.jp/products/items/13806/",
-    "calories": 770,
-    "protein": 15.4,
-    "fat": 36.5,
-    "carbs": 95,
-    "jans": [
-      "4902881459624"
-    ]
-  },
-  {
-    "id": "13807",
-    "name": "明星 築地銀だこ監修 たこ焼味焼そば",
-    "category": "yakisoba",
-    "price": 272,
-    "url": "https://www.myojofoods.co.jp/products/items/13807/",
-    "calories": 479,
-    "protein": 7.5,
-    "fat": 18.9,
-    "carbs": 69.7,
-    "jans": [
-      "4902881406635"
-    ]
-  },
-  {
-    "id": "13808",
-    "name": "明星 中華三昧カップ 四川飯店 汁なし四川麻辣麺",
-    "category": "regular",
-    "price": 387,
-    "url": "https://www.myojofoods.co.jp/products/items/13808/",
-    "calories": 481,
-    "protein": 10.1,
-    "fat": 18,
-    "carbs": 69.6,
-    "jans": [
-      "4902881419116"
-    ]
-  },
-  {
     "id": "13839",
     "name": "明星 一平ちゃん夜店の焼そば やみつき塩だれ味 今だけ!ガーリックマヨネーズ20%増量",
     "category": "yakisoba",
@@ -746,34 +704,6 @@
     "protein": 11.2,
     "fat": 32.2,
     "carbs": 72.6
-  },
-  {
-    "id": "13843",
-    "name": "明星 大相撲NOODLES 鶏塩ちゃんこ味うどん",
-    "category": "regular",
-    "price": 272,
-    "url": "https://www.myojofoods.co.jp/products/items/13843/",
-    "calories": 310,
-    "protein": 6.3,
-    "fat": 11.8,
-    "carbs": 44.7,
-    "jans": [
-      "4902881414715"
-    ]
-  },
-  {
-    "id": "13844",
-    "name": "明星 大相撲NOODLES 味噌ちゃんこ味ラーメン",
-    "category": "regular",
-    "price": 272,
-    "url": "https://www.myojofoods.co.jp/products/items/13844/",
-    "calories": 315,
-    "protein": 8.5,
-    "fat": 12,
-    "carbs": 43.3,
-    "jans": [
-      "4902881414753"
-    ]
   },
   {
     "id": "13845",

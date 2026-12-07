@@ -572,19 +572,6 @@
     "carbs": 8.6
   },
   {
-    "id": "4902705131262",
-    "category": "yogurt",
-    "url": "https://www.meiji.co.jp/products/yogurt/4902705131262.html",
-    "jans": [
-      "4902705131262"
-    ],
-    "name": "明治ブルガリアヨーグルトあじわい芳醇 苺コンフィチュール 110g",
-    "calories": 115,
-    "protein": 4.6,
-    "fat": 4.7,
-    "carbs": 13.6
-  },
-  {
     "id": "4902705131552",
     "category": "savas",
     "url": "https://www.meiji.co.jp/products/sports/4902705131552.html",
@@ -804,6 +791,19 @@
     "protein": 10,
     "fat": 0,
     "carbs": 10.6
+  },
+  {
+    "id": "4902705134522",
+    "category": "yogurt",
+    "url": "https://www.meiji.co.jp/products/yogurt/4902705134522.html",
+    "jans": [
+      "4902705134522"
+    ],
+    "name": "明治ブルガリアヨーグルトあじわい芳醇 蜂蜜ブレンド 110g",
+    "calories": 128,
+    "protein": 4.5,
+    "fat": 4.7,
+    "carbs": 17
   },
   {
     "id": "4902777300269",

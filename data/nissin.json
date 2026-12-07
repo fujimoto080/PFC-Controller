@@ -2592,6 +2592,34 @@
     ]
   },
   {
+    "id": "14043",
+    "name": "カップヌードル 明太クリーミーシーフード ビッグ",
+    "category": "即席麺",
+    "url": "https://www.nissin.com/jp/product/items/14043/",
+    "calories": 471,
+    "protein": 10.9,
+    "fat": 21.4,
+    "carbs": 58.8,
+    "price": 322,
+    "jans": [
+      "4902105301869"
+    ]
+  },
+  {
+    "id": "14044",
+    "name": "日清の最強どん兵衛 鴨だしそば",
+    "category": "即席麺",
+    "url": "https://www.nissin.com/jp/product/items/14044/",
+    "calories": 423,
+    "protein": 11.9,
+    "fat": 19.7,
+    "carbs": 49.6,
+    "price": 334,
+    "jans": [
+      "4902105296820"
+    ]
+  },
+  {
     "id": "8676",
     "name": "チキンラーメン Mini",
     "category": "即席麺",
