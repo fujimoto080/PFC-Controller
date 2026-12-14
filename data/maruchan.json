@@ -1216,6 +1216,34 @@
     ]
   },
   {
+    "id": "206955",
+    "name": "黄金色のたぬきつそば でか盛",
+    "category": "instant-cupnoodles",
+    "price": 322,
+    "url": "https://www.maruchan.co.jp/products/search/206955.html",
+    "calories": 729,
+    "protein": 16.3,
+    "fat": 40.4,
+    "carbs": 75.1,
+    "jans": [
+      "4901990385213"
+    ]
+  },
+  {
+    "id": "206956",
+    "name": "マルちゃん正麺 カップ もやし辛味噌",
+    "category": "instant-cupnoodles",
+    "price": 397,
+    "url": "https://www.maruchan.co.jp/products/search/206956.html",
+    "calories": 444,
+    "protein": 12.2,
+    "fat": 14.7,
+    "carbs": 65.7,
+    "jans": [
+      "4901990385237"
+    ]
+  },
+  {
     "id": "211402",
     "name": "昔ながらの中華そば",
     "category": "instant-noodles",

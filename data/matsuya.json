@@ -275,28 +275,6 @@
     "carbs": 154.8
   },
   {
-    "id": "ごろチキチリソース定食",
-    "name": "ごろチキチリソース定食",
-    "category": "teishoku",
-    "url": "https://www.matsuyafoods.co.jp/matsuya/menu/teishoku/tei_chicken_chili_hp_261020.html",
-    "price": 990,
-    "calories": 1361,
-    "protein": 56.5,
-    "fat": 75.3,
-    "carbs": 102.2
-  },
-  {
-    "id": "ごろチキチリソース定食 単品",
-    "name": "ごろチキチリソース定食 単品",
-    "category": "teishoku",
-    "url": "https://www.matsuyafoods.co.jp/matsuya/menu/teishoku/tei_chicken_chili_hp_261020.html",
-    "price": 650,
-    "calories": 957,
-    "protein": 48.4,
-    "fat": 73.1,
-    "carbs": 17.2
-  },
-  {
     "id": "ソーセージエッグ",
     "name": "ソーセージエッグ",
     "category": "sidemenu",
@@ -746,6 +724,39 @@
     "protein": 3.4,
     "fat": 8.5,
     "carbs": 9.5
+  },
+  {
+    "id": "炙り中落カルビ丼",
+    "name": "炙り中落カルビ丼",
+    "category": "don",
+    "url": "https://www.matsuyafoods.co.jp/matsuya/menu/don/don_aburi_kalbi_hp_261208.html",
+    "price": 1280,
+    "calories": 978,
+    "protein": 28.8,
+    "fat": 54.1,
+    "carbs": 94.9
+  },
+  {
+    "id": "炙り中落カルビ丼 ダブル",
+    "name": "炙り中落カルビ丼 ダブル",
+    "category": "don",
+    "url": "https://www.matsuyafoods.co.jp/matsuya/menu/don/don_aburi_kalbi_hp_261208.html",
+    "price": 1980,
+    "calories": 1575,
+    "protein": 50.7,
+    "fat": 106.3,
+    "carbs": 110.1
+  },
+  {
+    "id": "炙り中落カルビ丼 トリプル",
+    "name": "炙り中落カルビ丼 トリプル",
+    "category": "don",
+    "url": "https://www.matsuyafoods.co.jp/matsuya/menu/don/don_aburi_kalbi_hp_261208.html",
+    "price": 2680,
+    "calories": 2173,
+    "protein": 72.5,
+    "fat": 158.5,
+    "carbs": 125.3
   },
   {
     "id": "焼きのり",

@@ -202,10 +202,10 @@
     "name": "BASE RAMEN 鶏ガラ醤油ラーメン",
     "price": 442,
     "url": "https://shop.basefood.co.jp/products/deli/baseramen/torigarashoyu",
-    "calories": 307,
-    "protein": 16.7,
-    "fat": 8.1,
-    "carbs": 44.3,
+    "calories": 340,
+    "protein": 16.9,
+    "fat": 11.6,
+    "carbs": 44.5,
     "category": "deli/baseramen"
   },
   {
@@ -213,10 +213,10 @@
     "name": "BASE RAMEN 味噌ラーメン",
     "price": 442,
     "url": "https://shop.basefood.co.jp/products/deli/baseramen/miso",
-    "calories": 346,
-    "protein": 17.6,
-    "fat": 10.8,
-    "carbs": 47.6,
+    "calories": 354,
+    "protein": 17.8,
+    "fat": 11.5,
+    "carbs": 47.5,
     "category": "deli/baseramen"
   },
   {

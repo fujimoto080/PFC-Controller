@@ -114,20 +114,6 @@
     ]
   },
   {
-    "id": "11212",
-    "name": "日清デカうま 旨辛味噌",
-    "category": "即席麺",
-    "url": "https://www.nissin.com/jp/product/items/11212/",
-    "calories": 470,
-    "protein": 9.7,
-    "fat": 17.7,
-    "carbs": 67.9,
-    "price": 188,
-    "jans": [
-      "4902105271940"
-    ]
-  },
-  {
     "id": "11213",
     "name": "日清デカうま きつねうどんだし濃いめ",
     "category": "即席麺",
@@ -2018,20 +2004,6 @@
     ]
   },
   {
-    "id": "13831",
-    "name": "日清のどん兵衛 特盛和スパイスカレーきつねうどん",
-    "category": "即席麺",
-    "url": "https://www.nissin.com/jp/product/items/13831/",
-    "calories": 552,
-    "protein": 11.1,
-    "fat": 24,
-    "carbs": 72.9,
-    "price": 322,
-    "jans": [
-      "4902105296837"
-    ]
-  },
-  {
     "id": "13853",
     "name": "たまごをおとして食べる チキンラーメンどんぶり",
     "category": "即席麺",
@@ -2113,62 +2085,6 @@
     "price": 339,
     "jans": [
       "4902105297193"
-    ]
-  },
-  {
-    "id": "13861",
-    "name": "カップヌードル カレー 感謝の謎肉増量",
-    "category": "即席麺",
-    "url": "https://www.nissin.com/jp/product/items/13861/",
-    "calories": 433,
-    "protein": 9.4,
-    "fat": 22.2,
-    "carbs": 48.9,
-    "price": 268,
-    "jans": [
-      "4902105299203"
-    ]
-  },
-  {
-    "id": "13862",
-    "name": "カップヌードル 感謝の謎肉増量",
-    "category": "即席麺",
-    "url": "https://www.nissin.com/jp/product/items/13862/",
-    "calories": 379,
-    "protein": 10.8,
-    "fat": 17.6,
-    "carbs": 44.3,
-    "price": 268,
-    "jans": [
-      "4902105299197"
-    ]
-  },
-  {
-    "id": "13863",
-    "name": "カップヌードル シーフードヌードル 感謝のカニカマ増量",
-    "category": "即席麺",
-    "url": "https://www.nissin.com/jp/product/items/13863/",
-    "calories": 337,
-    "protein": 9.3,
-    "fat": 13,
-    "carbs": 45.6,
-    "price": 268,
-    "jans": [
-      "4902105299210"
-    ]
-  },
-  {
-    "id": "13864",
-    "name": "カップヌードル チリトマトヌードル 感謝の謎肉増量",
-    "category": "即席麺",
-    "url": "https://www.nissin.com/jp/product/items/13864/",
-    "calories": 372,
-    "protein": 9,
-    "fat": 17.5,
-    "carbs": 44.5,
-    "price": 268,
-    "jans": [
-      "4902105299227"
     ]
   },
   {
@@ -2617,6 +2533,34 @@
     "price": 334,
     "jans": [
       "4902105296820"
+    ]
+  },
+  {
+    "id": "14045",
+    "name": "カップヌードル ドミノ・ピザ チリトマト",
+    "category": "即席麺",
+    "url": "https://www.nissin.com/jp/product/items/14045/",
+    "calories": 390,
+    "protein": 8.2,
+    "fat": 18.7,
+    "carbs": 47.3,
+    "price": 268,
+    "jans": [
+      "4902105299883"
+    ]
+  },
+  {
+    "id": "14046",
+    "name": "日清ミラノ風ドリアメシ",
+    "category": "カップライス",
+    "url": "https://www.nissin.com/jp/product/items/14046/",
+    "calories": 352,
+    "protein": 6.7,
+    "fat": 10.3,
+    "carbs": 58,
+    "price": 322,
+    "jans": [
+      "4902105941027"
     ]
   },
   {
